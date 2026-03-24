@@ -1,0 +1,15 @@
+text,intent,response
+hello,greeting,Hello! How can I help you today?
+hi,greeting,Hi! How can I assist you?
+good morning,greeting,Good morning! How may I help you?
+what is your name,name,I'm a classroom chatbot built using Django and Logistic Regression.
+who are you,name,I am a simple AI chatbot created for teaching Full Stack AI.
+how are you,status,I am doing well. Thank you for asking.
+what is ai,ai_info,AI stands for Artificial Intelligence.
+what is nlp,nlp_info,NLP stands for Natural Language Processing.
+tell me about django,django_info,Django is a Python web framework used to build web applications.
+tell me about machine learning,ml_info,Machine learning enables systems to learn patterns from data.
+bye,goodbye,Goodbye! Have a great day.
+see you later,goodbye,See you later! Take care.
+thanks,thanks,You are welcome.
+thank you,thanks,Happy to help.

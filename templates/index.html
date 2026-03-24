@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Django Logistic Regression Chatbot</title>
+</head>
+<body>
+        <h1>AI Chatbot</h1>
+        
+        <form method="post" action="{{ url_for('chat') }}">
+                        <input type="text" name="message" placeholder="Type your message here..." required>
+            <button type="submit">Send</button>
+        </form>
+        <p></p>
+        {% if user_message %}
+            <strong>You:</strong> {{ user_message }}
+        {% endif %}
+        <p></p>
+        {% if bot_reply %}
+            <strong>Bot:</strong> {{ bot_reply }}
+            <p></p>
+            <strong>Predicted Intent:</strong> {{ predicted_intent }}
+        {% endif %}
+
+</body>
+</html>
